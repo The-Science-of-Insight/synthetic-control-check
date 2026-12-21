@@ -1,0 +1,12 @@
+site_name: sc-exposure-check
+site_description: "In simulation, regressing placebo runs points to a synthetic control's missed exposure"
+site_url: https://the-science-of-insight.github.io/sc-exposure-check/
+repo_url: https://github.com/The-Science-of-Insight/sc-exposure-check
+repo_name: The-Science-of-Insight/sc-exposure-check
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md

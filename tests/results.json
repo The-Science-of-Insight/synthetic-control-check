@@ -1,0 +1,169 @@
+{
+ "seed": 20261210,
+ "scale": 1.0,
+ "code_sha256": "3ba021ab5345a330781cf7f50154be1b7c3a21bbe0d55c1ca1af7cd3c5145bbb",
+ "results": {
+  "R1": {
+   "share_misled": 0.38333333333333336,
+   "share_misled_when_shock": 0.7385998715478485,
+   "auroc": {
+    "pre_fit": 0.5990119858989424,
+    "exposure_gap": 0.7032658049353702,
+    "outside_donor_range": 0.6666129259694477,
+    "largest_weight": 0.5431821386603995
+   },
+   "auroc_when_shock": {
+    "pre_fit": 0.6014143788056832,
+    "exposure_gap": 0.9979211622689883,
+    "outside_donor_range": 0.8864950325819891,
+    "largest_weight": 0.5267257771605598
+   },
+   "seconds": 0.8
+  },
+  "R2": {
+   "share_misled": 0.7453333333333333,
+   "1": {
+    "auroc": 0.9961933004898426,
+    "flagged_misled": 0.9771914132379249,
+    "flagged_fine": 0.06675392670157068
+   },
+   "3": {
+    "auroc": 0.904699631915631,
+    "flagged_misled": 0.9946332737030411,
+    "flagged_fine": 0.6897905759162304
+   },
+   "10": {
+    "auroc": 0.8346166724423756,
+    "flagged_misled": 1.0,
+    "flagged_fine": 0.9960732984293194
+   },
+   "seconds": 0.8
+  },
+  "R3": {
+   "shock_K1": {
+    "n": 2000,
+    "misled_after_se": 0.01058106209224764,
+    "true_exposure_found": 0.331,
+    "wrong_covariates_picked": 0.0,
+    "misled_before": 0.733,
+    "misled_after": 0.6615,
+    "error_before": 0.15373335972056384,
+    "error_after": 0.14709561523477738
+   },
+   "shock_K10": {
+    "n": 2000,
+    "misled_after_se": 0.009886297335200878,
+    "true_exposure_found": 0.0885,
+    "wrong_covariates_picked": 0.045,
+    "misled_before": 0.739,
+    "misled_after": 0.7335,
+    "error_before": 0.15290665616959956,
+    "error_after": 0.15413476200592216
+   },
+   "no_shock_K1": {
+    "n": 2000,
+    "misled_after_se": 0.004081038470781672,
+    "true_exposure_found": 0.046,
+    "wrong_covariates_picked": 0.0,
+    "misled_before": 0.0,
+    "misled_after": 0.0345,
+    "error_before": 0.005108793435028265,
+    "error_after": 0.04965160982095851
+   },
+   "no_shock_K10": {
+    "n": 2000,
+    "misled_after_se": 0.0039056209493497957,
+    "true_exposure_found": 0.0025,
+    "wrong_covariates_picked": 0.0455,
+    "misled_before": 0.0,
+    "misled_after": 0.0315,
+    "error_before": 0.005201163658858756,
+    "error_after": 0.02749522125736505
+   },
+   "seconds": 2.1
+  },
+  "R4": {
+   "shock_K1": {
+    "n": 600,
+    "misled_after_se": 0.004682512779045662,
+    "true_exposure_found": 0.9983333333333333,
+    "wrong_covariates_picked": 0.0,
+    "misled_before": 0.745,
+    "misled_after": 0.013333333333333334,
+    "error_before": 0.15726487367880213,
+    "error_after": 0.017231754739004245
+   },
+   "shock_K3": {
+    "n": 600,
+    "misled_after_se": 0.006162911769730399,
+    "true_exposure_found": 1.0,
+    "wrong_covariates_picked": 0.09333333333333334,
+    "misled_before": 0.7133333333333334,
+    "misled_after": 0.023333333333333334,
+    "error_before": 0.1498272406217953,
+    "error_after": 0.01665780571688324
+   },
+   "shock_K10": {
+    "n": 600,
+    "misled_after_se": 0.007672702937711741,
+    "true_exposure_found": 1.0,
+    "wrong_covariates_picked": 0.14833333333333334,
+    "misled_before": 0.74,
+    "misled_after": 0.03666666666666667,
+    "error_before": 0.14889634109839683,
+    "error_after": 0.019301497597071636
+   },
+   "no_shock_K1": {
+    "n": 600,
+    "misled_after_se": 0.0033222036417169007,
+    "true_exposure_found": 0.08,
+    "wrong_covariates_picked": 0.0,
+    "misled_before": 0.0,
+    "misled_after": 0.006666666666666667,
+    "error_before": 0.00516725699311623,
+    "error_after": 0.009205511186648434
+   },
+   "no_shock_K3": {
+    "n": 600,
+    "misled_after_se": 0.0028795254238618328,
+    "true_exposure_found": 0.023333333333333334,
+    "wrong_covariates_picked": 0.03166666666666667,
+    "misled_before": 0.0,
+    "misled_after": 0.005,
+    "error_before": 0.004893235595975085,
+    "error_after": 0.007650905987067277
+   },
+   "no_shock_K10": {
+    "n": 600,
+    "misled_after_se": 0.0016652771985913182,
+    "true_exposure_found": 0.006666666666666667,
+    "wrong_covariates_picked": 0.05,
+    "misled_before": 0.0,
+    "misled_after": 0.0016666666666666668,
+    "error_before": 0.0055250821520342105,
+    "error_after": 0.006620879662624976
+   },
+   "quadratic_K10": {
+    "n": 600,
+    "misled_after_se": 0.02040515548508196,
+    "true_exposure_found": 0.9983333333333333,
+    "wrong_covariates_picked": 0.16666666666666666,
+    "misled_before": 0.77,
+    "misled_after": 0.4866666666666667,
+    "error_before": 0.31526526830339824,
+    "error_after": 0.1677602670091079
+   },
+   "noisy_proxy_K10": {
+    "n": 600,
+    "misled_after_se": 0.02012691214748533,
+    "true_exposure_found": 0.9283333333333333,
+    "wrong_covariates_picked": 0.15333333333333332,
+    "misled_before": 0.7333333333333333,
+    "misled_after": 0.4166666666666667,
+    "error_before": 0.15218598314274837,
+    "error_after": 0.06578218893250422
+   },
+   "seconds": 36.2
+  }
+ }
+}

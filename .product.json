@@ -1,0 +1,17 @@
+{
+ "repo": "sc-exposure-check",
+ "dist": "soi-sc-exposure-check",
+ "tool": "sc_exposure_check",
+ "version": "0.1.0",
+ "domain": "datascience",
+ "study_date": "2026-12-09",
+ "slug": "synthetic-control-fit",
+ "headline": "In simulation, regressing placebo runs points to a synthetic control's missed exposure",
+ "description": "In simulation, regressing placebo runs points to a synthetic control's missed exposure. From a Science of Insight case study.",
+ "topics": [
+  "data-science",
+  "causal-inference",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/"
+}
