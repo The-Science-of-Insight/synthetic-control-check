@@ -1,6 +1,8 @@
 {
- "repo": "sc-exposure-check",
- "dist": "soi-sc-exposure-check",
+ "repo": "synthetic-control-check",
+ "dist": "soi-synthetic-control-check",
+ "module": "synthetic_control_check",
+ "old_repo": "sc-exposure-check",
  "tool": "sc_exposure_check",
  "version": "0.1.0",
  "domain": "datascience",

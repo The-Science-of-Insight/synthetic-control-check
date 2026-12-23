@@ -1,7 +1,7 @@
-# sc-exposure-check
+# synthetic-control-check
 
-[![CI](https://github.com/The-Science-of-Insight/sc-exposure-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/sc-exposure-check/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-sc-exposure-check.svg)](https://pypi.org/project/soi-sc-exposure-check/)
+[![CI](https://github.com/The-Science-of-Insight/synthetic-control-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/synthetic-control-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-synthetic-control-check.svg)](https://pypi.org/project/soi-synthetic-control-check/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
@@ -9,14 +9,16 @@
 
 sc_exposure_check is a prototype Python tool for synthetic control studies with one treated unit and a donor pool: give it outcomes and candidate covariates, and it returns flagged exposures, donor weights, warnings and the estimate before and after correction. Tested only in simulation, it assumes a linear shock; a flag is a reason to examine the mechanism, not proof.
 
+In its case study, and in the docstring below, this tool is called `sc_exposure_check`. Import it as `synthetic_control_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Data science methods case study (2026-12-09): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/software/) · [research log](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/log/).
+Data science methods case study (2026-12-09): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/datascience/2026-12-09/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-sc-exposure-check
+pip install soi-synthetic-control-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import sc_exposure_check
+import synthetic_control_check
 ```
 
 ```bash
-sc-exposure-check --help          # or: python -m sc_exposure_check --help
+synthetic-control-check --help          # or: python -m synthetic_control_check --help
 ```
 
 | Function |
@@ -37,6 +39,10 @@ sc-exposure-check --help          # or: python -m sc_exposure_check --help
 | `t_quantile(p, df)` |
 | `exposure_check(Y, X, treated=0, t0=None, alpha=0.05, names=None, threshold=None, iters=400)` |
 | `from_long(df, unit, time, outcome, covariates, treated, t0, **kw)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -111,7 +117,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/sc-exposure-check/](https://the-science-of-insight.github.io/sc-exposure-check/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/synthetic-control-check/](https://the-science-of-insight.github.io/synthetic-control-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

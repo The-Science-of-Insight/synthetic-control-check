@@ -19,7 +19,7 @@ import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import bench_case  # noqa: E402
-import sc_exposure_check  # noqa: E402
+import synthetic_control_check  # noqa: E402
 
 
 def main(argv=None):
@@ -39,7 +39,7 @@ def main(argv=None):
                 call()
                 times.append(time.perf_counter() - t)
         rows.append({"size": size, "n": n, "median_s": statistics.median(times)})
-    env = {"sc_exposure_check": getattr(sc_exposure_check, "__version__", "0.1.0"), "numpy": np.__version__,
+    env = {"sc_exposure_check": getattr(synthetic_control_check, "__version__", "0.1.0"), "numpy": np.__version__,
            "python": platform.python_version(), "machine": f"{platform.system()} {platform.machine()}"}
     print(f"sc_exposure_check {env['sc_exposure_check']}, numpy {env['numpy']}, Python {env['python']}, {env['machine']}\n")
     print("| Input | n | Median time |\n|---|---|---|")

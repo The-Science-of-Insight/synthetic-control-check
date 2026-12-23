@@ -1,7 +1,7 @@
 """Benchmark case for sc_exposure_check: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import sc_exposure_check as tool
+import synthetic_control_check as tool
 
 SIZES = {"small": 20, "large": 80}
 

@@ -5,7 +5,7 @@ from conftest import load_study
 import numpy as np
 
 inv = load_study()
-import sc_exposure_check as scx
+import synthetic_control_check as scx
 
 
 def test_t_quantile_matches_tables():
